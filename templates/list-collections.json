@@ -283,6 +283,9 @@
         "cf5e4c28-6aa0-46c3-b6da-ad8bce3aa8fd",
         "0f331a33-2e64-4e1d-b681-ae29a13536ea"
       ],
+      "custom_css": [
+        ".collection-infinite-scroll {display: none; }"
+      ],
       "settings": {
         "container": "container",
         "padding_full_width": 0,
