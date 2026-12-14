@@ -641,6 +641,9 @@
         "text_VWNTpy",
         "text_LHmwdj"
       ],
+      "custom_css": [
+        "@media (max-width: 767px) {.halo-item .policies-icon {margin-bottom: 8px; } }"
+      ],
       "settings": {
         "id_section": "",
         "container": "1170",
