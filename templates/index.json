@@ -1049,14 +1049,14 @@
         "product_tabs_wraCcH": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Mens",
+            "title": "Men's",
             "collection": "mens-luxury-watches"
           }
         },
         "product_tabs_RxxWYb": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Womens",
+            "title": "Women's",
             "collection": "womens-luxury-watches"
           }
         }
