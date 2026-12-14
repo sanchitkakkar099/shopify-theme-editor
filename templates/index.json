@@ -1489,14 +1489,14 @@
         "product_tabs_XUJCBb": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Mens",
+            "title": "Men's",
             "collection": "mens-luxury-bracelets"
           }
         },
         "product_tabs_YnzRqx": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Womens",
+            "title": "Women's",
             "collection": "womens-bracelets"
           }
         }
