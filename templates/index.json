@@ -1269,14 +1269,14 @@
         "product_tabs_kAnTBD": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Mens",
+            "title": "Men's",
             "collection": "mens-necklaces"
           }
         },
         "product_tabs_nNYfpX": {
           "type": "ProductTabs",
           "settings": {
-            "title": "Womens",
+            "title": "Women's",
             "collection": "womens-necklaces"
           }
         }
